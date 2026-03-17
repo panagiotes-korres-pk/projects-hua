@@ -7,6 +7,6 @@ public class Main {
       pet.sleep();
       pet.sleep();
 
-        System.out.println("final energy: " + pet.getEnergy());
+        System.out.println("final energy: " + pet.getEnergy()) ;
     }
 }
